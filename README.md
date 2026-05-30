@@ -186,6 +186,7 @@ algorithms, knowledgebase and AI technology.
 *Search engines that can be used to check if your data's been breached*
 
 * [CredenShow](https://credenshow.com/) - Identify your compromised credentials before others do.
+*  [Dropbase](https://dropbase.shop) - US-focused OSINT and data breach platform. Search thousands of leaked databases by email, username, name, phone, address, IP, SSN, DOB, Discord ID, and more. Includes malware log search and public API.
 * [HIB Ransomed](https://haveibeenransom.com/) - Because people have the right to know if their data has been leaked.
 * [HEROIC.NOW](https://heroic.com/) - Has your data been leaked on the dark web? Scan your identities for FREE.
 * [IKnowYour.Dad](https://iknowyour.dad/) - Data Breach Search Engine.
